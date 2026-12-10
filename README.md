@@ -1,6 +1,4 @@
-# portfolio-analytics-platform
-
-**Live site:** https://portfolio-analytics.daniel-liu.dev
+# # portfolio-tracker-platform
 
 A full-stack web app for tracking a fund's holdings, performance and research, with an AI assistant that answers questions about the portfolio. It is modelled on the internal tools portfolio managers and analysts use at an investment fund.
 
