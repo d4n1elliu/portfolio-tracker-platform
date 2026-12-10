@@ -1,4 +1,4 @@
-# # portfolio-tracker-platform
+# Portfolio Tracker Platform
 
 A full-stack web app for tracking a fund's holdings, performance and research, with an AI assistant that answers questions about the portfolio. It is modelled on the internal tools portfolio managers and analysts use at an investment fund.
 
