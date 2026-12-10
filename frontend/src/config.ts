@@ -3,7 +3,7 @@
 /** Backend address. Override it with VITE_API_URL in frontend/.env. */
 export const API_URL: string = import.meta.env.VITE_API_URL ?? 'http://localhost:8000'
 
-export const APP_NAME = 'Portfolio Analytics Platform'
+export const APP_NAME = 'Portfolio Tracker Platform'
 export const APP_TAGLINE = 'A fictional fund. No real client data.'
 
 /** Controls how dates and numbers are written, for example 16 Mar 2026. */
