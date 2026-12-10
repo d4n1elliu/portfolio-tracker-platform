@@ -101,7 +101,7 @@ python -m scripts.run_evals --answers    # also judges the assistant's answers: 
 ## Project structure
 
 ```
-portfolio-analytics-platform/
+portfolio-tracker-platform/
 ├── backend/
 │   ├── app/
 │   │   ├── ai/           The assistant, its tools, research search and evals

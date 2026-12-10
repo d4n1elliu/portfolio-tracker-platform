@@ -1,1 +1,1 @@
-"""Portfolio Analytics API application package."""
+"""Portfolio Tracker API application package."""
